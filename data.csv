@@ -1,0 +1,5 @@
+model,date,usd_per_1m_tokens,mmlu_score,source,source_title,source_date,source_url
+GPT-4,2023-03-14,37.5,86,Epoch AI,"LLM inference prices have fallen rapidly but unequally across tasks (Cottier, Snodin, Owen and Adamczewski; table of lowest prices at fixed performance)",2025-03,https://epoch.ai/data-insights/llm-inference-price-trends
+GPT-4 Turbo,2023-11-06,15,87,Epoch AI,"LLM inference prices have fallen rapidly but unequally across tasks (Cottier, Snodin, Owen and Adamczewski; table of lowest prices at fixed performance)",2025-03,https://epoch.ai/data-insights/llm-inference-price-trends
+GPT-4o,2024-05-13,7.5,87,Epoch AI,"LLM inference prices have fallen rapidly but unequally across tasks (Cottier, Snodin, Owen and Adamczewski; table of lowest prices at fixed performance)",2025-03,https://epoch.ai/data-insights/llm-inference-price-trends
+Gemini 2.0 Flash,2025-02-05,0.18,88,Epoch AI,"LLM inference prices have fallen rapidly but unequally across tasks (Cottier, Snodin, Owen and Adamczewski; table of lowest prices at fixed performance)",2025-03,https://epoch.ai/data-insights/llm-inference-price-trends
