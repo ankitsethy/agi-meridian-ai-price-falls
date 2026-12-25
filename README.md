@@ -13,4 +13,4 @@ What it measures: the lowest price per million tokens (US dollars, as Epoch AI's
 ## Licence and citation
 Epoch AI publishes its data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Our compilation (selection, structure, per-row sourcing) is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each figure belongs to the publisher named in its row and stays under that publisher's own terms; follow the row's source link for those.
 
-Cite as: AGI Meridian, auerin.com/progress/ai-bubble/ (price falls section; data as of 2026-11-07).
+Cite as: AGI Meridian, [auerin.com/progress/ai-bubble/](https://auerin.com/progress/ai-bubble/) (price falls section; data as of 2026-11-07).
