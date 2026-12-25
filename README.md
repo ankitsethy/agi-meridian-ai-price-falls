@@ -1,5 +1,7 @@
 # The price of the same AI skill level, falling since 2023
 
+Page: [auerin.com/progress/ai-bubble/](https://auerin.com/progress/ai-bubble/)
+
 What it measures: the lowest price per million tokens (US dollars, as Epoch AI's table prints it) at which an AI model reached a fixed score on one general-knowledge test (MMLU), by model release date. Same skill level, falling price.
 
 - Rows: 4 models, 2023-03-14 to 2025-02-05. Price points are Epoch AI's "lowest inference prices at fixed performance" table; `mmlu_score` is the fixed performance level for that row.
